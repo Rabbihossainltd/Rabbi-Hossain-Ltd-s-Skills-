@@ -18,6 +18,7 @@ If you opened this file by link, add the path to `https://raw.githubusercontent.
 | Every task | `HISTORY.md`: his likes, dislikes and past mistakes |
 | Any screen, page, component, poster or slide | `skills/rabbi-design-taste/SKILL.md`, then the project in `PROJECTS.md` |
 | Any code | `CODEBASE.md`, then the project in `PROJECTS.md` |
+| Security audit, or work on sign-in, accounts, payment, uploads, messages, admin, an API or the database | `SECURITY.md` |
 | Work in an existing repo | Also that repo's own `AGENTS.md`, `CLAUDE.md`, `rules.md` and `memory.md`, if present |
 
 ## Which rule wins
@@ -115,6 +116,7 @@ If a design rule asks for reference images you do not have, use the pattern text
 - [ ] Loading, empty and error states exist.
 - [ ] The design checklist in the skill passes.
 - [ ] The same issue was searched for on other screens.
+- [ ] The matching checks in `SECURITY.md` pass when the work touches user data or access.
 - [ ] `HISTORY.md` has a row for his message.
 - [ ] The report is short and separates live from local.
 
