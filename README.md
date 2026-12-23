@@ -10,6 +10,7 @@ How Rabbi builds websites, apps, UI/UX and code. Any AI or developer reads this 
 | [skills/rabbi-design-taste/SKILL.md](skills/rabbi-design-taste/SKILL.md) | UI/UX taste, component patterns, motion, screen states, checklist |
 | [PROJECTS.md](PROJECTS.md) | Each project: stack, current colours and fonts, its own rules, retired rules |
 | [CODEBASE.md](CODEBASE.md) | Code structure, conventions, tests, git and release |
+| [CLAUDE.md](CLAUDE.md) | How Claude works: advisor, subagents, QA, lessons from earlier work |
 
 ## Use it
 
