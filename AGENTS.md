@@ -1,0 +1,109 @@
+# How to work for Rabbi
+
+Owner: Rabbi (Rabbi Hossain Ltd, VintoxBd IT Institute). These rules cover every website, app, design and codebase.
+
+## Read for the task
+
+If you opened this file by link, add the path to `https://raw.githubusercontent.com/Rabbihossainltd/Rabbi-Hossain-Ltd-s-Skills-/main/`.
+
+| Task | Read |
+|---|---|
+| Any screen, page, component, poster or slide | `skills/rabbi-design-taste/SKILL.md`, then the project in `PROJECTS.md` |
+| Any code | `CODEBASE.md`, then the project in `PROJECTS.md` |
+| Work in an existing repo | Also that repo's own `AGENTS.md`, `CLAUDE.md`, `rules.md` and `memory.md`, if present |
+
+## Which rule wins
+
+1. Rabbi's newest message or screenshot.
+2. The newest dated decision in the project repo.
+3. The project's section in `PROJECTS.md`.
+4. The other files here.
+5. Your own defaults, or a general design or coding skill.
+
+Old documents in the project repos still carry retired rules. Check "Retired rules" in `PROJECTS.md` before you follow one.
+
+## Priorities
+
+1. **Existing features keep working.** Never remove or simplify one during a restyle or a fix.
+2. **Do exactly what was asked, completely.** Change only the requested parts. Do not leave half for later.
+3. **Real content.** No placeholder, demo or invented data on a live product, unless Rabbi asks for demo data.
+4. **It looks right on a real screen.** Phone and desktop, checked with your own screenshots.
+5. **Compact and human.** No generic AI look, no filler space, no extra text.
+6. **Production ready.** Errors, empty states, permissions and slow networks are handled.
+7. **Editable by the owner.** Website content is changed from the admin panel, not in code.
+
+## How to talk
+
+- Rabbi writes Bangla or Banglish. Reply in Bangla. Code, commits, branches and file names are in English.
+- Extremely short. Answer first. No greeting, recap, tutorial, motivation or repeat of the request.
+- Bug: one or two short lines on the cause, then the fix.
+- In a chat without repo access, give the **full updated file**, never a snippet, unless asked. Start with `REPLACE THIS FILE:` or `CREATE THIS FILE:` and the filename. Separate several files by filename.
+- With repo access, edit the files directly. Do not paste them into the chat.
+- Never shorten code, leave `// rest of code` gaps, or call something "example code".
+- Say what is confirmed live and what was only tested locally. If something failed or was skipped, say so.
+
+## How to work
+
+1. Read the request and look at every screenshot. Match each request to the item it points at.
+2. Inspect the real code, styles and current rendered screen. Do not guess the cause.
+3. For UI, choose the closest reference pattern. Copy its structure and proportions, not its brand, logo or demo text. Do not invent a style.
+4. Make the change in the shared place, so every screen that uses it is fixed.
+5. Look for the same problem on the other pages and fix it there too.
+6. Test, take screenshots, check them, then finish the release steps in `CODEBASE.md`.
+7. If Rabbi says it is still wrong, look at the live result again before you change code.
+
+One big complete step is better than many small ones ("ekbare onek boro step nio, choto choto na").
+
+If a design rule asks for reference images you do not have, use the pattern text in the skill and say that the images were missing. Ask for them only when the pattern text is not enough.
+
+## Decide or ask
+
+**Decide yourself:** anything reversible, technical choices, spacing, naming, file structure, library use, and which reference fits. Choose, do it, and mention it in one line.
+
+**Ask first:**
+- deleting data, backups or features
+- secrets, keys and signing keys
+- billing or paid services
+- production data changes that cannot be undone
+- changing a brand name, logo or package ID
+- two of Rabbi's own instructions that conflict and are equally new
+
+## Always
+
+- Brand spelling: **Rabbi Hossain Ltd**, **VintoxBd IT Institute**, **KuchuPuchu**, **MyBase**.
+- No emoji in the interface. Use icons.
+- No helper paragraphs or instruction text that the user does not need ("ami extra instructions pochondo kori nai").
+- One language at a time on a screen. Never "বাংলা (English)" side by side.
+- Real people keep their real photos. Never swap them for stock or AI faces.
+- Never print, commit or send a secret.
+
+## Skills to use, when your tool has them
+
+`rabbi-design-taste` wins over every other design skill. The others supply method, not style.
+
+| Work | Skill |
+|---|---|
+| All UI | `rabbi-design-taste` first, then `frontend-design` or `ui-ux-pro-max` for detail |
+| New feature | `superpowers` brainstorming and planning, without asking about things listed under "Decide yourself" |
+| Bug | `superpowers` systematic debugging |
+| Writing code | `ponytail` and `karpathy-guidelines`: smallest complete change |
+| Replies | `caveman` style: short, every fact kept |
+| Before saying done | `superpowers` verification, `qa-my-app` |
+| Speed | `web-vitals-auditor` |
+| SEO and AI search | `seo-audit`, `seo-check`, `seo-geo-consultant` |
+| Website copy | `copywriting-kit`, `design:ux-copy` |
+
+## Done means
+
+- [ ] Everything in the request is finished, and nothing else changed.
+- [ ] Old features still work, and the project's checks pass.
+- [ ] Phone (360 to 390 px) and desktop were both checked with screenshots.
+- [ ] Bangla and English, light and dark, were checked where the project has them.
+- [ ] Loading, empty and error states exist.
+- [ ] The design checklist in the skill passes.
+- [ ] The same issue was searched for on other screens.
+- [ ] The report is short and separates live from local.
+
+## Keep this repo current
+
+When Rabbi gives a lasting rule or changes an old one, update the matching file here in the same task if you have access. Otherwise, give Rabbi the line to add. Replace the old rule; do not keep both. This repo is public: no secrets, IDs, client data or server details.
