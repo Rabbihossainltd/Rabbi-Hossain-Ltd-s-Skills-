@@ -15,6 +15,7 @@ If you opened this file by link, add the path to `https://raw.githubusercontent.
 
 | Task | Read |
 |---|---|
+| Every task | `HISTORY.md`: his likes, dislikes and past mistakes |
 | Any screen, page, component, poster or slide | `skills/rabbi-design-taste/SKILL.md`, then the project in `PROJECTS.md` |
 | Any code | `CODEBASE.md`, then the project in `PROJECTS.md` |
 | Work in an existing repo | Also that repo's own `AGENTS.md`, `CLAUDE.md`, `rules.md` and `memory.md`, if present |
@@ -114,8 +115,11 @@ If a design rule asks for reference images you do not have, use the pattern text
 - [ ] Loading, empty and error states exist.
 - [ ] The design checklist in the skill passes.
 - [ ] The same issue was searched for on other screens.
+- [ ] `HISTORY.md` has a row for his message.
 - [ ] The report is short and separates live from local.
 
 ## Keep this repo current
+
+Learn from every message Rabbi sends and record it in `HISTORY.md`. The steps are at the top of that file.
 
 When Rabbi gives a lasting rule or changes an old one, update the matching file here in the same task if you have access. Otherwise, give Rabbi the line to add. Replace the old rule; do not keep both. This repo is public: no secrets, IDs, client data or server details.

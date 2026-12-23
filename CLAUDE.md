@@ -2,7 +2,7 @@
 
 # How Claude works with Rabbi
 
-`AGENTS.md` holds the rules. This file holds the method: who does what, how work is tested, and what earlier sessions taught. If the two disagree, `AGENTS.md` wins.
+`AGENTS.md` holds the rules. This file holds the method: who does what and how work is tested. If the two disagree, `AGENTS.md` wins.
 
 ## Roles
 
@@ -56,7 +56,7 @@ If an agent is not installed, use `general-purpose`.
 4. Change the shared place, then search for the same problem on other screens.
 5. Run the QA below.
 6. Open the pull request, watch the checks, and release as `CODEBASE.md` says.
-7. Open the live result, then report in a few lines: done, live or local, not checked.
+7. Open the live result and add what his message taught to `HISTORY.md`. Then report in a few lines: done, live or local, not checked.
 
 ## QA
 
@@ -79,21 +79,8 @@ If something could not be tested, such as a real phone, a push notification or a
 
 ## What working with Rabbi has taught
 
-| What happened | Do this |
-|---|---|
-| A request to move links was misread, and the top bar he liked was removed | Unclear request: ask. Never remove something to solve a layout complaint |
-| "Rename" in a plan was read as a product rename, and KuchuPuchu had to be restored | A brand name changes only when he says so directly |
-| The first version of these rules let the AI choose some things itself. He corrected it | Nothing from the AI's own taste |
-| He asked for a preview and got a pull request | A preview is one HTML file shown in the chat. No pull request, no publishing |
-| An interpretation of a reference was built instead of the reference | Compare with the reference line by line and copy its structure |
-| Redesigned employee screens lost button words and field labels | After a restyle, check that every button and field still has its label |
-| The phone dashboard crashed while desktop worked | Phone and desktop can be separate code. Sign in and test both |
-| A screenshot test passed with an old picture, because the difference was small | Look at the screenshots yourself |
-| A text replacement in a script changed nothing and gave no error | Check that every scripted edit was applied |
-| The app sent a setting in a place the server did not read | Check both sides of an API, then test the full path |
-| Commits reached `main` directly because the remote was missing | Check the remote and the branch before each commit |
-| Android builds ran out of memory in the cloud container | Build the APK in CI |
+His likes, dislikes, past mistakes and the log of his requests are in `HISTORY.md`. Read it before work, and update it after every message from him.
 
 He sends many points in one message, often from his phone, and expects all of them finished. Short progress lines are enough. When he is upset, look at the live screen again, fix it, and do not defend the old work.
 
-Add a row when he corrects something that can happen again. Keep it general: no client data, account details or server details.
+@HISTORY.md
