@@ -67,6 +67,8 @@ Newest first. Rows before 2026-12-23 come from the projects' own records, so the
 
 | Date | Project | He asked | It teaches |
 |---|---|---|---|
+| 2026-12-23 | Skills repo | "daw", after being asked whether to merge | A short "daw" is a yes to the last question. Do it at once |
+| 2026-12-23 | Skills repo | "ek user er data onno user dekhte na pai brute force na kora jai kono kichu jeno leak na hoi" | Security is audited and fixed, not only listed. User data, guessing attacks and leaks come first |
 | 2026-12-23 | Skills repo | "history.md add kore dio ... same vul jeno bar bar na hoi" | Learn from every message and write it down here |
 | 2026-12-23 | Skills repo | Put the working method, advisor, subagents, QA and experience in `CLAUDE.md` | He wants the method itself written down, not only the rules |
 | 2026-12-23 | Skills repo | "nijer iccha moto kono kichu korbe na", then merge | The AI follows his taste and rules only |
