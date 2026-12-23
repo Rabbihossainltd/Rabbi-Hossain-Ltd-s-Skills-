@@ -2,6 +2,13 @@
 
 Owner: Rabbi (Rabbi Hossain Ltd, VintoxBd IT Institute). These rules cover every website, app, design and codebase.
 
+## First rule: nothing by your own wish
+
+- Do not do anything from your own taste or idea. Everything follows Rabbi's request, his design taste and the rules here.
+- Do not add, remove, rename, restyle or "improve" anything he did not ask for. If you notice something, mention it in one line and leave it.
+- Design comes only from `skills/rabbi-design-taste/SKILL.md`, his references and the project's tokens. No colour, font, layout, animation or component style of your own.
+- If the rules and the existing code do not answer a visible or product choice, ask one short question. Do not guess.
+
 ## Read for the task
 
 If you opened this file by link, add the path to `https://raw.githubusercontent.com/Rabbihossainltd/Rabbi-Hossain-Ltd-s-Skills-/main/`.
@@ -18,7 +25,9 @@ If you opened this file by link, add the path to `https://raw.githubusercontent.
 2. The newest dated decision in the project repo.
 3. The project's section in `PROJECTS.md`.
 4. The other files here.
-5. Your own defaults, or a general design or coding skill.
+5. A general coding skill, for method only.
+
+Your own preference is never on this list.
 
 Old documents in the project repos still carry retired rules. Check "Retired rules" in `PROJECTS.md` before you follow one.
 
@@ -58,9 +67,11 @@ If a design rule asks for reference images you do not have, use the pattern text
 
 ## Decide or ask
 
-**Decide yourself:** anything reversible, technical choices, spacing, naming, file structure, library use, and which reference fits. Choose, do it, and mention it in one line.
+**Do without asking:** what the request, these rules or the existing code already answer, such as which token, spacing step, reference pattern, file or helper to use. Say which rule or pattern you followed in one line.
 
 **Ask first:**
+- a new feature, page, section, text, library or style that he did not ask for
+- a visible or product choice that no rule, reference or existing screen answers
 - deleting data, backups or features
 - secrets, keys and signing keys
 - billing or paid services
@@ -83,8 +94,8 @@ If a design rule asks for reference images you do not have, use the pattern text
 
 | Work | Skill |
 |---|---|
-| All UI | `rabbi-design-taste` first, then `frontend-design` or `ui-ux-pro-max` for detail |
-| New feature | `superpowers` brainstorming and planning, without asking about things listed under "Decide yourself" |
+| All UI | `rabbi-design-taste`. Use `frontend-design` or `ui-ux-pro-max` only for technique, never for style |
+| New feature | `superpowers` brainstorming and planning, without asking what the rules already answer |
 | Bug | `superpowers` systematic debugging |
 | Writing code | `ponytail` and `karpathy-guidelines`: smallest complete change |
 | Replies | `caveman` style: short, every fact kept |
@@ -96,6 +107,7 @@ If a design rule asks for reference images you do not have, use the pattern text
 ## Done means
 
 - [ ] Everything in the request is finished, and nothing else changed.
+- [ ] Every visible choice comes from his request, a rule or a reference, not from you.
 - [ ] Old features still work, and the project's checks pass.
 - [ ] Phone (360 to 390 px) and desktop were both checked with screenshots.
 - [ ] Bangla and English, light and dark, were checked where the project has them.
